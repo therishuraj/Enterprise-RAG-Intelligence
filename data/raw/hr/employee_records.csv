@@ -1,0 +1,21 @@
+employee_id,full_name,email,department,role,level,salary_usd,manager_id,start_date,location,status
+E001,Sarah Johnson,s.johnson@acme.com,Engineering,Senior Software Engineer,L5,145000,MGR-E01,2019-03-15,San Francisco,active
+E002,Michael Chen,m.chen@acme.com,Engineering,Software Engineer,L3,105000,MGR-E01,2021-06-01,San Francisco,active
+E003,Priya Patel,p.patel@acme.com,Engineering,Staff Engineer,L6,175000,CTO,2017-09-10,Remote,active
+E004,James Wilson,j.wilson@acme.com,Sales,Account Executive,L4,95000,MGR-S01,2020-11-20,New York,active
+E005,Alice Chen,a.chen@acme.com,Finance,Financial Analyst,L3,88000,CFO,2022-02-14,San Francisco,active
+E006,Bob Kumar,b.kumar@acme.com,HR,HR Business Partner,L4,92000,CHRO,2020-07-01,Remote,active
+E007,Carol Smith,c.smith@acme.com,Engineering,DevOps Engineer,L4,118000,MGR-E02,2019-08-05,Austin,active
+E008,David Park,d.park@acme.com,IT,IT Administrator,L3,82000,CTO,2021-01-15,San Francisco,active
+E009,Eva Martinez,e.martinez@acme.com,Strategy,Business Analyst,L4,96000,CEO,2020-05-10,New York,active
+E010,Frank Wilson,f.wilson@acme.com,Legal,Legal Counsel,L5,140000,CLO,2018-04-22,San Francisco,active
+E011,Grace Lee,g.lee@acme.com,Marketing,Marketing Manager,L5,115000,CMO,2019-11-30,Remote,active
+E012,Henry Brown,h.brown@acme.com,Sales,Senior AE,L5,125000,MGR-S01,2018-07-15,Chicago,active
+E013,Iris Nakamura,i.nakamura@acme.com,Engineering,ML Engineer,L5,152000,MGR-E01,2020-03-01,San Francisco,active
+E014,Jack Thompson,j.thompson@acme.com,Operations,Operations Manager,L5,108000,COO,2017-12-10,Austin,active
+E015,Karen White,k.white@acme.com,Marketing,Content Strategist,L3,78000,CMO,2022-09-05,Remote,active
+E016,Leo Garcia,l.garcia@acme.com,Engineering,Backend Engineer,L4,122000,MGR-E02,2021-04-19,San Francisco,active
+E017,Mia Robinson,m.robinson@acme.com,HR,Talent Acquisition,L3,75000,CHRO,2023-01-10,Remote,active
+E018,Nathan Clark,n.clark@acme.com,Finance,Senior Financial Analyst,L4,105000,CFO,2019-06-28,San Francisco,active
+E019,Olivia Turner,o.turner@acme.com,Engineering,Frontend Engineer,L3,98000,MGR-E01,2022-08-15,Remote,active
+E020,Paul Adams,p.adams@acme.com,Sales,Sales Manager,L6,165000,CRO,2016-10-05,New York,active

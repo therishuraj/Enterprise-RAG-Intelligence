@@ -1,0 +1,75 @@
+ACME CORPORATION — ANNUAL COMPLIANCE AUDIT REPORT 2024
+========================================================
+Classification: CONFIDENTIAL — Legal & Admin Only
+Clearance Level: 4
+Prepared by: KPMG LLP on behalf of ACME Corporation
+Audit Period: January 1 – September 30, 2024
+
+EXECUTIVE SUMMARY
+-----------------
+KPMG conducted a comprehensive compliance audit of ACME Corporation covering SOC 2 Type II,
+GDPR, PCI-DSS (SAQ-D), and ISO 27001 readiness. Overall compliance posture is STRONG with
+no critical findings. Three medium findings and four low findings were identified.
+
+AUDIT SCOPE
+-----------
+1. Information Security Controls (ISO 27001 Annex A)
+2. Data Privacy Compliance (GDPR)
+3. Payment Card Industry (PCI-DSS v4.0)
+4. SOC 2 Trust Service Criteria (Security, Availability, Confidentiality)
+
+FINDINGS SUMMARY
+-----------------
+Finding ID | Severity | Area         | Description                          | Status
+FND-001    | Medium   | Access Ctrl  | 12 former employee accounts not      | Remediated
+           |          |              | deprovisioned within 24-hr policy    |
+FND-002    | Medium   | Encryption   | 3 internal S3 buckets missing        | Remediated
+           |          |              | server-side encryption                |
+FND-003    | Medium   | Logging      | Application logs retained only       | In Progress
+           |          |              | 45 days vs required 90 days          |
+FND-004    | Low      | Training     | 18% of employees overdue on          | In Progress
+           |          |              | annual security awareness training    |
+FND-005    | Low      | Patching     | 7 non-critical CVEs unpatched >30    | Remediated
+           |          |              | days on internal servers             |
+FND-006    | Low      | GDPR         | Privacy notices not updated for      | Remediated
+           |          |              | 2 new data processing activities     |
+FND-007    | Low      | Vendor Mgmt  | 2 vendor DPAs expired; not renewed   | In Progress
+
+DETAILED FINDINGS
+-----------------
+FND-001: Access Control — Deprovisioning Delay
+  Risk: Former employees retained system access post-termination.
+  Observation: 12 accounts active after employment end date; longest: 18 days overdue.
+  Recommendation: Automate deprovisioning via HR-IT integration within 4 hours of termination.
+  Management Response: HR-IT automated workflow deployed September 5, 2024. Finding closed.
+
+FND-002: S3 Bucket Encryption
+  Risk: Unencrypted data at rest in 3 internal buckets (logs-archive, reports-2022, temp-exports).
+  Recommendation: Enable SSE-S3 or SSE-KMS on all buckets; add preventive SCP to deny unencrypted buckets.
+  Management Response: All buckets encrypted. SCP deployed. Finding closed.
+
+FND-003: Log Retention
+  Risk: Application logs purged at 45 days; compliance requires 90 days minimum.
+  Recommendation: Update CloudWatch log group retention policies; archive to S3 Glacier after 30 days.
+  Target Date: November 30, 2024. Owner: E003 (Priya Patel).
+
+FND-004: Security Training
+  Risk: 18% of workforce (38 employees) not current on annual security awareness training.
+  Recommendation: Mandatory completion by October 31, 2024; block system access if overdue.
+  Target Date: October 31, 2024. Owner: HR + IT Security.
+
+OVERALL COMPLIANCE RATINGS
+-----------------------------
+SOC 2 Type II:   PASS — Certificate renewal recommended (current cert expires Feb 2025)
+GDPR:            SUBSTANTIALLY COMPLIANT — Minor gaps noted in FND-004, FND-007
+PCI-DSS v4.0:    PASS — No findings; annual SAQ-D resubmission due March 2025
+ISO 27001:       READY — Formal certification audit recommended Q1 2025
+
+CONCLUSION
+----------
+ACME Corporation demonstrates a mature compliance program. The findings identified are
+operationally manageable and do not represent systemic control failures. KPMG recommends
+pursuing ISO 27001 certification in Q1 2025 to formalize the existing control framework.
+
+Signed: KPMG LLP Partner, Enterprise Risk Services
+Date: October 8, 2024

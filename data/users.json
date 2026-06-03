@@ -1,0 +1,8 @@
+{
+  "U001": { "name": "Alice Chen",    "email": "a.chen@acme.com",    "role": "finance",     "dept": "accounting",  "clearance": 2, "password": "finance123" },
+  "U002": { "name": "Bob Kumar",     "email": "b.kumar@acme.com",   "role": "hr",          "dept": "people_ops",  "clearance": 2, "password": "hr123" },
+  "U003": { "name": "Carol Smith",   "email": "c.smith@acme.com",   "role": "engineering", "dept": "platform",    "clearance": 3, "password": "eng123" },
+  "U004": { "name": "David Park",    "email": "d.park@acme.com",    "role": "admin",       "dept": "it",          "clearance": 5, "password": "admin123" },
+  "U005": { "name": "Eva Martinez",  "email": "e.martinez@acme.com","role": "analyst",     "dept": "strategy",    "clearance": 2, "password": "analyst123" },
+  "U006": { "name": "Frank Wilson",  "email": "f.wilson@acme.com",  "role": "legal",       "dept": "compliance",  "clearance": 3, "password": "legal123" }
+}

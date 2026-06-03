@@ -1,0 +1,17 @@
+product_id,product_name,category,sku,unit_cost_usd,unit_price_usd,stock_quantity,reorder_level,warehouse,last_restocked,supplier
+PROD-001,Enterprise SaaS License - Basic,Software,SKU-SW-001,0,299,450,50,Digital,2024-09-01,Internal
+PROD-002,Enterprise SaaS License - Pro,Software,SKU-SW-002,0,799,280,30,Digital,2024-09-01,Internal
+PROD-003,Enterprise SaaS License - Ultimate,Software,SKU-SW-003,0,1499,120,20,Digital,2024-09-01,Internal
+PROD-004,API Access - 100K calls/mo,API,SKU-API-001,0,49,9999,100,Digital,2024-09-01,Internal
+PROD-005,API Access - 1M calls/mo,API,SKU-API-002,0,199,9999,100,Digital,2024-09-01,Internal
+PROD-006,Professional Services - Day Rate,Services,SKU-PS-001,800,2500,999,10,N/A,2024-10-01,Internal
+PROD-007,Implementation Package - Small,Services,SKU-PS-002,4000,12000,45,5,N/A,2024-10-01,Internal
+PROD-008,Implementation Package - Enterprise,Services,SKU-PS-003,18000,48000,12,2,N/A,2024-10-01,Internal
+PROD-009,Server Hardware - Rack Unit,Hardware,SKU-HW-001,2400,5500,34,10,Austin-WH,2024-08-15,Dell
+PROD-010,Network Switch - 48 Port,Hardware,SKU-HW-002,1200,3200,22,5,Austin-WH,2024-07-20,Cisco
+PROD-011,Workstation - Developer Grade,Hardware,SKU-HW-003,1800,4200,18,5,Austin-WH,2024-09-10,Dell
+PROD-012,Laptop - Standard,Hardware,SKU-HW-004,900,1800,67,15,Austin-WH,2024-09-15,Lenovo
+PROD-013,Training Course - Cloud Fundamentals,Training,SKU-TR-001,0,495,9999,50,Digital,2024-10-01,Internal
+PROD-014,Training Course - Security Essentials,Training,SKU-TR-002,0,695,9999,50,Digital,2024-10-01,Internal
+PROD-015,Support Contract - Standard,Support,SKU-SP-001,200,1200,180,20,N/A,2024-10-01,Internal
+PROD-016,Support Contract - Premium 24x7,Support,SKU-SP-002,600,3600,85,10,N/A,2024-10-01,Internal

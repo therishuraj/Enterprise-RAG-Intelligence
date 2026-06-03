@@ -1,0 +1,22 @@
+[
+  {"timestamp": "2024-09-18T14:32:01Z", "level": "ERROR", "service": "order-svc", "host": "ecs-order-3a", "message": "Connection pool exhausted: max_connections=100 reached", "trace_id": "abc123", "span_id": "001"},
+  {"timestamp": "2024-09-18T14:32:03Z", "level": "ERROR", "service": "order-svc", "host": "ecs-order-3b", "message": "PostgreSQL connection timeout after 30000ms", "trace_id": "abc124", "span_id": "002"},
+  {"timestamp": "2024-09-18T14:33:15Z", "level": "WARN",  "service": "api-gw",   "host": "lambda-gw-01", "message": "Upstream order-svc returning 503; circuit breaker OPEN", "trace_id": "abc125", "span_id": "003"},
+  {"timestamp": "2024-09-18T14:34:00Z", "level": "INFO",  "service": "pagerduty-alerter", "host": "monitoring-01", "message": "P1 alert triggered: order-svc error_rate=8.4% (threshold=5%)", "trace_id": "abc126", "span_id": "004"},
+  {"timestamp": "2024-09-18T14:45:22Z", "level": "ERROR", "service": "order-svc", "host": "ecs-order-3c", "message": "Migration query running for 13 minutes; table lock held on orders", "trace_id": "abc127", "span_id": "005"},
+  {"timestamp": "2024-09-18T15:05:10Z", "level": "INFO",  "service": "deploy-svc","host": "cicd-runner-01","message": "Rollback initiated: order-svc v2.8.4 -> v2.8.3", "trace_id": "abc128", "span_id": "006"},
+  {"timestamp": "2024-09-18T15:18:44Z", "level": "INFO",  "service": "order-svc", "host": "ecs-order-3a", "message": "Service restored at 50% capacity after rollback", "trace_id": "abc129", "span_id": "007"},
+  {"timestamp": "2024-09-18T15:48:30Z", "level": "INFO",  "service": "rds-monitor","host": "dba-tooling-01","message": "Runaway query pg_stat_activity pid=48291 manually terminated by DBA", "trace_id": "abc130", "span_id": "008"},
+  {"timestamp": "2024-09-18T16:05:01Z", "level": "INFO",  "service": "order-svc", "host": "ecs-order-3a", "message": "Full capacity restored; error_rate=0.08%", "trace_id": "abc131", "span_id": "009"},
+  {"timestamp": "2024-09-18T16:17:00Z", "level": "INFO",  "service": "incident-mgr","host": "monitoring-01","message": "INC-2024-0047 resolved. Duration: 105 minutes", "trace_id": "abc132", "span_id": "010"},
+  {"timestamp": "2024-10-01T09:12:05Z", "level": "INFO",  "service": "auth-svc",  "host": "ecs-auth-01",  "message": "User login successful: user_id=E001, role=engineering", "trace_id": "def001", "span_id": "011"},
+  {"timestamp": "2024-10-01T09:13:22Z", "level": "INFO",  "service": "api-gw",   "host": "lambda-gw-02", "message": "Request: POST /v1/orders, user=E004, duration=142ms, status=201", "trace_id": "def002", "span_id": "012"},
+  {"timestamp": "2024-10-01T10:00:00Z", "level": "INFO",  "service": "analytics-svc","host": "emr-master-01","message": "Nightly ETL job started: source=postgres, target=redshift", "trace_id": "def003", "span_id": "013"},
+  {"timestamp": "2024-10-01T10:45:33Z", "level": "INFO",  "service": "analytics-svc","host": "emr-master-01","message": "ETL completed: 1,842,394 rows processed, 0 errors", "trace_id": "def004", "span_id": "014"},
+  {"timestamp": "2024-10-02T03:15:00Z", "level": "WARN",  "service": "product-svc","host": "ecs-product-2a","message": "Elasticsearch response time p99=850ms (threshold=500ms)", "trace_id": "def005", "span_id": "015"},
+  {"timestamp": "2024-10-02T08:30:11Z", "level": "ERROR", "service": "notif-svc", "host": "ecs-notif-01", "message": "SES bounce rate=5.2% exceeds threshold=5%; pausing email sends", "trace_id": "def006", "span_id": "016"},
+  {"timestamp": "2024-10-03T11:22:44Z", "level": "INFO",  "service": "deploy-svc","host": "cicd-runner-02","message": "Deployment order-svc v2.8.5 succeeded; canary 10% traffic", "trace_id": "def007", "span_id": "017"},
+  {"timestamp": "2024-10-03T11:45:00Z", "level": "INFO",  "service": "deploy-svc","host": "cicd-runner-02","message": "Canary health OK; promoting order-svc v2.8.5 to 100% traffic", "trace_id": "def008", "span_id": "018"},
+  {"timestamp": "2024-10-04T14:05:19Z", "level": "WARN",  "service": "rds-monitor","host": "dba-tooling-01","message": "RDS CPU utilization=78% (threshold=70%); recommend read replica scaling", "trace_id": "def009", "span_id": "019"},
+  {"timestamp": "2024-10-05T09:00:00Z", "level": "INFO",  "service": "cert-manager","host": "infra-01",   "message": "TLS certificate auto-renewed: api.acme.internal, expires 2025-10-05", "trace_id": "def010", "span_id": "020"}
+]

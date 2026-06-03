@@ -1,0 +1,27 @@
+{
+  "role_collection_map": {
+    "admin":       ["finance_txt", "finance_csv", "hr_txt", "engineering_txt", "compliance_txt", "logs_json", "operations_csv"],
+    "finance":     ["finance_txt", "finance_csv"],
+    "hr":          ["hr_txt", "finance_csv"],
+    "engineering": ["engineering_txt", "logs_json", "operations_csv"],
+    "analyst":     ["finance_csv", "operations_csv", "engineering_txt"],
+    "legal":       ["compliance_txt", "hr_txt"]
+  },
+  "document_clearance": {
+    "q3_financial_report.txt":  { "allowed_roles": ["finance", "admin"],                    "clearance": 2 },
+    "budget_2024.csv":          { "allowed_roles": ["finance", "admin"],                    "clearance": 2 },
+    "expense_records.csv":      { "allowed_roles": ["finance", "admin"],                    "clearance": 3 },
+    "employee_handbook.txt":    { "allowed_roles": ["hr", "admin", "all"],                  "clearance": 1 },
+    "leave_policy.txt":         { "allowed_roles": ["hr", "admin", "all"],                  "clearance": 1 },
+    "employee_records.csv":     { "allowed_roles": ["hr", "admin"],                         "clearance": 4 },
+    "system_architecture.txt":  { "allowed_roles": ["engineering", "admin"],                "clearance": 3 },
+    "api_documentation.txt":    { "allowed_roles": ["engineering", "analyst", "admin"],     "clearance": 2 },
+    "incident_report.txt":      { "allowed_roles": ["engineering", "admin"],                "clearance": 3 },
+    "gdpr_policy.txt":          { "allowed_roles": ["legal", "admin", "hr"],                "clearance": 2 },
+    "audit_report_2024.txt":    { "allowed_roles": ["legal", "admin"],                      "clearance": 4 },
+    "system_logs.json":         { "allowed_roles": ["engineering", "admin"],                "clearance": 3 },
+    "security_alerts.json":     { "allowed_roles": ["admin"],                               "clearance": 5 },
+    "inventory_data.csv":       { "allowed_roles": ["operations", "analyst", "admin"],      "clearance": 1 },
+    "operational_metrics.csv":  { "allowed_roles": ["engineering", "operations", "analyst", "admin"], "clearance": 2 }
+  }
+}

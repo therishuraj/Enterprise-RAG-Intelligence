@@ -1,0 +1,29 @@
+expense_id,date,employee_id,department,category,vendor,amount_usd,approved_by,status,notes
+EXP-2024-0001,2024-07-02,E045,Engineering,Software License,JetBrains,4800,MGR-E01,approved,Annual IDE licenses x10
+EXP-2024-0002,2024-07-05,E012,Sales,Travel,Delta Airlines,1240,MGR-S01,approved,NYC client visit
+EXP-2024-0003,2024-07-08,E078,Marketing,Advertising,Google Ads,15000,MGR-M01,approved,Q3 campaign
+EXP-2024-0004,2024-07-10,E034,HR,Training,Coursera Business,2400,MGR-H01,approved,Team upskilling
+EXP-2024-0005,2024-07-15,E089,Engineering,Cloud Services,AWS,38000,MGR-E01,approved,Monthly compute
+EXP-2024-0006,2024-07-18,E022,Sales,Entertainment,Restaurant,890,MGR-S01,approved,Client dinner SF
+EXP-2024-0007,2024-07-22,E056,Operations,Equipment,Dell,12500,MGR-O01,approved,Server hardware
+EXP-2024-0008,2024-07-25,E011,Marketing,Events,Eventbrite,5600,MGR-M01,approved,Webinar platform
+EXP-2024-0009,2024-07-30,E067,Engineering,Consulting,Deloitte,45000,CFO,approved,Security audit
+EXP-2024-0010,2024-08-01,E033,Sales,Travel,United Airlines,980,MGR-S01,approved,Chicago deal close
+EXP-2024-0011,2024-08-05,E041,R&D,Research,IEEE,1200,MGR-R01,approved,Journal subscriptions
+EXP-2024-0012,2024-08-08,E019,Engineering,Software License,GitHub Enterprise,8400,MGR-E01,approved,Annual license
+EXP-2024-0013,2024-08-12,E055,Marketing,Content,Shutterstock,480,MGR-M01,approved,Image library
+EXP-2024-0014,2024-08-15,E072,HR,Recruitment,LinkedIn Recruiter,9600,MGR-H01,approved,Q3 hiring drive
+EXP-2024-0015,2024-08-19,E038,Operations,Facilities,WeWork,28000,CFO,approved,Aug office rent
+EXP-2024-0016,2024-08-22,E091,Sales,Travel,Marriott,2100,MGR-S01,approved,LA conference hotel
+EXP-2024-0017,2024-08-26,E047,Engineering,Cloud Services,GCP,22000,MGR-E01,approved,Data pipeline infra
+EXP-2024-0018,2024-08-29,E063,Legal,Legal Services,Baker McKenzie,35000,CFO,approved,Contract review
+EXP-2024-0019,2024-09-03,E029,Sales,Software,Salesforce,18000,MGR-S01,approved,CRM licenses Q3
+EXP-2024-0020,2024-09-05,E015,Marketing,Advertising,Meta Ads,12000,MGR-M01,approved,Social campaigns
+EXP-2024-0021,2024-09-09,E082,R&D,Equipment,NVIDIA,68000,CFO,approved,GPU workstation x2
+EXP-2024-0022,2024-09-12,E044,Engineering,Cloud Services,AWS,41000,MGR-E01,approved,Monthly compute
+EXP-2024-0023,2024-09-16,E057,HR,Benefits,Aetna,52000,CFO,approved,Q3 health insurance
+EXP-2024-0024,2024-09-19,E031,Operations,Facilities,WeWork,28000,CFO,approved,Sep office rent
+EXP-2024-0025,2024-09-23,E076,Sales,Travel,Hyatt,1800,MGR-S01,approved,Boston summit hotel
+EXP-2024-0026,2024-09-26,E049,Engineering,Training,AWS Training,3200,MGR-E01,approved,Cloud certification
+EXP-2024-0027,2024-09-28,E018,Marketing,Analytics,Mixpanel,2400,MGR-M01,approved,Analytics platform
+EXP-2024-0028,2024-09-30,E065,Legal,Compliance,KPMG,28000,CFO,approved,Compliance audit Q3

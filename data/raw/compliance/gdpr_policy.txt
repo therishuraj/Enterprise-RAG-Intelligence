@@ -1,0 +1,94 @@
+ACME CORPORATION — GDPR & DATA PRIVACY POLICY
+===============================================
+Version 2.0 | Effective Date: January 1, 2024
+Classification: Internal — Legal, HR, Admin
+Approved by: Chief Legal Officer
+
+1. SCOPE AND PURPOSE
+---------------------
+This policy applies to all ACME employees, contractors, and third-party processors who
+handle personal data of EU/EEA residents. ACME Corporation is committed to compliance
+with the General Data Protection Regulation (GDPR, EU 2016/679) and applicable national
+data protection laws.
+
+2. DATA CATEGORIES PROCESSED
+------------------------------
+Category A — Basic Contact Data:
+  Name, email, phone, address. Legal basis: Contract performance.
+
+Category B — Employment Data:
+  Salary, performance reviews, disciplinary records. Legal basis: Legal obligation.
+  Retention: 7 years post-employment.
+
+Category C — Customer Behavioral Data:
+  Clickstream, purchase history, device identifiers. Legal basis: Legitimate interest.
+  Retention: 24 months from last interaction.
+
+Category D — Financial Data:
+  Payment methods, transaction history. Legal basis: Contract performance.
+  Retention: 7 years (tax and audit requirements).
+
+Category E — Special Category Data (Art. 9 GDPR):
+  Health data collected only for statutory HR purposes (e.g., sick leave).
+  Legal basis: Explicit consent or legal obligation. DPO approval required.
+
+3. DATA SUBJECT RIGHTS
+------------------------
+ACME must respond to the following requests within 30 days:
+  - Right of Access (Art. 15): Provide copy of personal data held
+  - Right to Rectification (Art. 16): Correct inaccurate data
+  - Right to Erasure (Art. 17): Delete data when no longer needed
+  - Right to Portability (Art. 20): Export data in machine-readable format
+  - Right to Object (Art. 21): Stop processing for legitimate interest purposes
+
+Submit requests to: privacy@acme.com
+DPO Contact: dpo@acme.com | +49 30 12345678
+
+4. DATA BREACH NOTIFICATION
+-----------------------------
+Procedure:
+  Hour 0-1:   Identify and contain the breach; notify CISO
+  Hour 1-24:  CISO assesses scope; engages DPO and Legal
+  Hour 24-72: If risk to data subjects exists, notify supervisory authority
+  Hour 72+:   If high risk, notify affected data subjects directly
+
+Supervisory Authorities:
+  Germany (primary): Bundesbeauftragte für den Datenschutz (BfDI)
+  UK: Information Commissioner's Office (ICO)
+  France: Commission Nationale de l'Informatique et des Libertés (CNIL)
+
+5. INTERNATIONAL DATA TRANSFERS
+---------------------------------
+Transfers outside EU/EEA require one of:
+  - EU Standard Contractual Clauses (SCCs) — ACME template in Legal Drive
+  - Adequacy decision (US transfers: EU-US Data Privacy Framework)
+  - Binding Corporate Rules (not currently implemented)
+
+Cloud services used that involve international transfers:
+  - AWS (US): SCCs + AWS DPA in place
+  - Stripe (US): SCCs + Stripe DPA in place
+  - Datadog (US): SCCs in place
+
+6. DATA PROCESSING AGREEMENTS
+-------------------------------
+All vendors handling personal data must sign a DPA before receiving data.
+Template: legal/templates/dpa_template_v3.docx
+Approval: Legal department sign-off required.
+Registry: All DPAs logged in vendor registry (legal/vendor_registry.xlsx)
+
+7. RETENTION AND DELETION
+---------------------------
+Data must not be retained beyond the periods stated in Section 2.
+Automated deletion: Data Platform team runs monthly purge jobs.
+Manual deletion: Requests tracked in Jira project PRIVACY.
+Backups: Excluded from automatic purge; DBA handles on case-by-case basis.
+
+8. EMPLOYEE OBLIGATIONS
+------------------------
+All employees handling personal data must:
+  - Complete annual GDPR training (Learning Portal, course GDPR-101)
+  - Not share personal data externally without Legal/DPO approval
+  - Report suspected breaches to security@acme.com immediately
+  - Not process personal data on personal devices
+
+Non-compliance may result in disciplinary action and personal liability under GDPR.

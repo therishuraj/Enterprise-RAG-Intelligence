@@ -1,0 +1,101 @@
+ACME CORPORATION — EMPLOYEE HANDBOOK
+======================================
+Version 4.2 | Effective Date: January 1, 2024
+Classification: Internal — All Employees
+
+WELCOME TO ACME CORPORATION
+----------------------------
+This handbook outlines our company policies, benefits, and expectations. All employees
+are required to read and acknowledge this document. Questions should be directed to hr@acme.com.
+
+SECTION 1: CODE OF CONDUCT
+----------------------------
+All employees are expected to:
+- Act with integrity and professionalism at all times
+- Treat colleagues, clients, and partners with respect
+- Protect confidential company and client information
+- Report any ethical concerns to ethics@acme.com or use the anonymous hotline: 1-800-ACME-ETH
+- Avoid conflicts of interest; disclose any potential conflicts to your manager and HR
+
+Violations of the Code of Conduct may result in disciplinary action up to and including termination.
+
+SECTION 2: WORK HOURS AND FLEXIBILITY
+--------------------------------------
+Standard Hours: Monday–Friday, 9:00 AM – 6:00 PM local time
+Core Hours (required online): 10:00 AM – 4:00 PM local time
+Remote Work: Up to 3 days per week for eligible roles (approved by manager)
+Overtime: Must be pre-approved by manager; non-exempt employees eligible for 1.5x pay
+
+SECTION 3: COMPENSATION AND PAYROLL
+--------------------------------------
+Pay Frequency: Bi-weekly (every other Friday)
+Direct Deposit: Required; set up through the HR portal within first week
+Pay Stubs: Available in the HR portal (hr.acme.internal) under "Payroll"
+Annual Reviews: Conducted in December; increases effective February 1 of following year
+Merit Increases: Based on performance rating (1-5 scale); average 4.2% in 2023
+
+SECTION 4: BENEFITS OVERVIEW
+------------------------------
+Health Insurance:
+  - Medical: Aetna PPO or HMO (employee premium: $180/mo individual, $420/mo family)
+  - Dental: MetLife (employee premium: $22/mo individual, $58/mo family)
+  - Vision: VSP (employee premium: $8/mo individual, $18/mo family)
+  Coverage begins first day of the month following 30 days of employment.
+
+Retirement:
+  - 401(k) through Fidelity; company matches 4% of salary up to IRS limit
+  - Vesting: 25% per year, fully vested after 4 years
+  - Enrollment: Automatic at 3% contribution; adjust any time in Fidelity portal
+
+Life and Disability Insurance:
+  - Basic Life: 2x annual salary (company paid)
+  - Short-term Disability: 60% salary for up to 12 weeks
+  - Long-term Disability: 60% salary after 90-day elimination period
+
+SECTION 5: TIME OFF
+--------------------
+Annual Leave (PTO):
+  Years 0-2: 15 days per year
+  Years 3-5: 18 days per year
+  Years 6+:  22 days per year
+  PTO accrues monthly; up to 10 days may roll over to next year.
+
+Sick Leave: 10 days per year; does not roll over; no payout on termination.
+Bereavement: 3 days for immediate family (spouse, child, parent, sibling); 1 day extended family.
+Jury Duty: Full pay for duration; provide court summons to HR.
+Volunteer Time Off: 2 days per year for approved volunteer activities.
+
+Company Holidays (2024):
+  New Year's Day, MLK Jr. Day, Presidents' Day, Memorial Day, Juneteenth,
+  Independence Day, Labor Day, Thanksgiving + day after, Christmas Eve, Christmas Day.
+
+SECTION 6: PERFORMANCE MANAGEMENT
+------------------------------------
+Review Cycle: Annual (December) with optional mid-year check-in (June)
+Rating Scale: 1 (Below Expectations) to 5 (Exceptional); average target is 3.5
+PIPs: Performance Improvement Plans are 60 days; HR and manager must both sign.
+Promotion Eligibility: Minimum 18 months in current role; rating of 4.0+ in last review.
+
+SECTION 7: LEARNING AND DEVELOPMENT
+--------------------------------------
+Annual L&D Budget: $2,000 per employee per year
+Eligible: Courses, certifications, conferences, books, professional memberships
+Approval: Manager approval required; submit L&D request in HR portal 2 weeks prior.
+Tuition Reimbursement: Up to $5,250/year for job-related degree programs (IRS tax-free limit).
+
+SECTION 8: ACCEPTABLE USE OF COMPANY TECHNOLOGY
+-------------------------------------------------
+Company-provided devices, email, and systems are for business use primarily.
+Limited personal use is permitted if it does not interfere with work.
+Prohibited: Installing unauthorized software, sharing credentials, accessing adult content,
+            cryptocurrency mining, or any activity that violates applicable law.
+All data on company devices is subject to monitoring and may be reviewed by IT.
+
+SECTION 9: TERMINATION
+------------------------
+Voluntary Resignation: 2 weeks notice expected; longer preferred for senior roles.
+Final Paycheck: Within 3 business days of last day (per applicable state law).
+COBRA: Health benefits continue for up to 18 months at employee's cost + 2% admin fee.
+Return of Property: All equipment must be returned on last day; IT will coordinate.
+
+For questions: hr@acme.com | HR Hotline: ext. 4000 | HR Portal: hr.acme.internal

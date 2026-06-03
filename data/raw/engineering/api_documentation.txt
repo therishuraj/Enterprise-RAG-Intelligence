@@ -1,0 +1,100 @@
+ACME CORPORATION — INTERNAL API DOCUMENTATION
+==============================================
+Version 1.8 | Last Updated: October 2024
+Classification: Internal — Engineering, Analysts, Admin
+Base URL: https://api.acme.internal/v1
+
+AUTHENTICATION
+--------------
+All endpoints require Bearer token authentication except /health and /auth/login.
+Header: Authorization: Bearer <access_token>
+Token expiry: 3600 seconds. Refresh using POST /auth/refresh.
+
+---
+
+ENDPOINT: POST /auth/login
+Description: Authenticate user and receive access token
+Request Body:
+  { "email": "user@acme.com", "password": "string" }
+Response 200:
+  { "access_token": "eyJ...", "refresh_token": "eyJ...", "expires_in": 3600, "role": "engineer" }
+Response 401:
+  { "error": "invalid_credentials", "message": "Email or password is incorrect" }
+
+---
+
+ENDPOINT: GET /products
+Description: List product catalog with filtering
+Query Params:
+  - category (string): Filter by product category
+  - min_price (float): Minimum price filter
+  - max_price (float): Maximum price filter
+  - in_stock (bool): Only return in-stock items (default: false)
+  - page (int): Page number (default: 1)
+  - limit (int): Results per page, max 100 (default: 20)
+Response 200:
+  { "products": [...], "total": 1240, "page": 1, "limit": 20 }
+Rate Limit: 1000 req/min
+
+---
+
+ENDPOINT: POST /orders
+Description: Create a new order
+Request Body:
+  {
+    "customer_id": "CUST-001",
+    "items": [{"product_id": "PROD-042", "quantity": 2, "unit_price": 49.99}],
+    "shipping_address": {"street": "...", "city": "...", "state": "...", "zip": "..."},
+    "payment_method_id": "pm_stripe_abc123"
+  }
+Response 201:
+  { "order_id": "ORD-2024-00847", "status": "pending", "total": 99.98, "estimated_delivery": "2024-10-20" }
+Response 402:
+  { "error": "payment_failed", "message": "Card declined" }
+Rate Limit: 100 req/min per user
+
+---
+
+ENDPOINT: GET /orders/{order_id}
+Description: Retrieve order details
+Path Params: order_id (string)
+Response 200:
+  { "order_id": "ORD-2024-00847", "status": "shipped", "tracking_number": "1Z999AA...", "items": [...] }
+Response 404:
+  { "error": "not_found", "message": "Order not found" }
+
+---
+
+ENDPOINT: GET /analytics/revenue
+Description: Revenue metrics (analyst+ role required)
+Query Params:
+  - start_date (ISO8601): Start of period
+  - end_date (ISO8601): End of period
+  - granularity (string): day | week | month
+  - segment (string): product | region | channel
+Response 200:
+  { "period": "2024-Q3", "total_revenue": 4200000, "breakdown": [...] }
+Rate Limit: 60 req/min
+
+---
+
+ERROR CODES
+-----------
+400 Bad Request       - Invalid request parameters
+401 Unauthorized      - Missing or invalid auth token
+403 Forbidden         - Insufficient role permissions
+404 Not Found         - Resource does not exist
+422 Unprocessable     - Request validation failed
+429 Too Many Requests - Rate limit exceeded (Retry-After header provided)
+500 Internal Error    - Server error (auto-alerted to on-call)
+503 Unavailable       - Service temporarily down for maintenance
+
+---
+
+WEBHOOKS
+--------
+ACME supports outbound webhooks for order and payment events.
+Configure in the developer portal: developer.acme.internal
+Payload signing: HMAC-SHA256 with shared secret (verify X-ACME-Signature header).
+Retry policy: 3 attempts with exponential backoff (1min, 5min, 30min).
+Events: order.created, order.shipped, order.delivered, payment.succeeded, payment.failed

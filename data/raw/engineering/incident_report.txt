@@ -1,0 +1,79 @@
+ACME CORPORATION — INCIDENT REPORT
+====================================
+Incident ID: INC-2024-0047
+Classification: Internal — Engineering & Admin Only
+Severity: P1 (Critical)
+Status: Resolved
+
+INCIDENT SUMMARY
+-----------------
+A complete outage of the Order Service (order-svc) occurred on September 18, 2024 from
+14:32 UTC to 16:17 UTC, resulting in 105 minutes of downtime. Approximately 8,400 customer
+orders were delayed. No data loss occurred. All queued orders were processed successfully
+after service restoration.
+
+TIMELINE
+---------
+14:32 UTC  - Automated alert: order-svc error rate exceeded 5% threshold (PagerDuty P1)
+14:34 UTC  - On-call engineer (E003 Priya Patel) acknowledged alert
+14:38 UTC  - Initial investigation: ECS task health checks failing, containers restarting
+14:45 UTC  - Identified root cause: PostgreSQL connection pool exhaustion
+14:52 UTC  - Attempted mitigation: increased connection pool size (no effect, DB at limit)
+15:05 UTC  - Decision: roll back to previous deployment (v2.8.3 from v2.8.4)
+15:18 UTC  - Rollback completed; service partially restored (50% capacity)
+15:35 UTC  - DB DBA team (E007 Carol Smith) identified runaway query from v2.8.4 migration
+15:48 UTC  - Runaway migration query manually terminated on RDS
+16:05 UTC  - Full service capacity restored; error rate < 0.1%
+16:17 UTC  - Incident declared resolved; all-clear sent to stakeholders
+16:45 UTC  - Post-mortem initiated
+
+ROOT CAUSE
+-----------
+A database migration introduced in v2.8.4 added an index to the orders table
+(23 million rows) without using CONCURRENTLY option. The migration ran as a full
+table lock, exhausting all 100 available PostgreSQL connections. New order
+transactions could not acquire connections and timed out with HTTP 500 errors.
+
+CONTRIBUTING FACTORS
+---------------------
+1. Migration was not tested against a production-scale dataset in staging
+   (staging DB had only 500K rows; production has 23M rows)
+2. Migration script did not use CREATE INDEX CONCURRENTLY
+3. Runbook for "DB connection exhaustion" was outdated (last updated 2022)
+4. Automated migration smoke test did not include query plan analysis
+
+IMPACT
+-------
+- Duration: 105 minutes (14:32–16:17 UTC)
+- Orders affected: ~8,400 orders queued, all later processed successfully
+- Revenue impact: Estimated $42,000 in delayed transactions
+- Customer impact: ~3,200 customers received delayed confirmation emails
+- SLA breach: Yes — exceeded 99.95% monthly SLA (requires customer credit per contract)
+
+REMEDIATION ACTIONS
+--------------------
+Immediate (completed):
+  [X] Rolled back v2.8.4 deployment
+  [X] Terminated runaway DB migration
+  [X] Applied migration correctly using CONCURRENTLY on non-locked table
+
+Short-term (due Oct 18, 2024):
+  [ ] Update all future DB migrations to require CONCURRENTLY for large tables (E016)
+  [ ] Add pre-migration check: if table > 1M rows, require CONCURRENTLY (E003)
+  [ ] Update DB connection exhaustion runbook (E007)
+  [ ] Add staging data seeding job to match 10% of production volume (E013)
+
+Long-term (due Dec 31, 2024):
+  [ ] Implement PgBouncer connection pooler to reduce direct DB connections (E003)
+  [ ] Add automated query plan regression tests in CI pipeline (E016)
+  [ ] Review all pending migrations older than 30 days for similar risk (DBA team)
+
+LESSONS LEARNED
+----------------
+1. Always use CREATE INDEX CONCURRENTLY for tables with > 100K rows
+2. Staging database must mirror production data volume for migration testing
+3. Runbooks need quarterly review; stale runbooks slow incident response
+
+Prepared by: E003 Priya Patel (Staff Engineer)
+Reviewed by: CTO, VP Engineering
+Date: September 20, 2024

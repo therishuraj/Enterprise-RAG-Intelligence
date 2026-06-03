@@ -1,0 +1,94 @@
+ACME CORPORATION — LEAVE POLICY
+=================================
+Version 3.1 | Effective: January 1, 2024
+Classification: Internal — All Employees
+
+1. ANNUAL LEAVE (PAID TIME OFF)
+--------------------------------
+Accrual Rates:
+  0–2 years of service:   15 days/year  (1.25 days/month)
+  3–5 years of service:   18 days/year  (1.50 days/month)
+  6+ years of service:    22 days/year  (1.83 days/month)
+
+Carryover: Maximum 10 unused days may carry over to January 1 of next year.
+           Any days above 10 are forfeited at year-end.
+Payout on Termination: Accrued unused PTO is paid out at current base salary rate.
+Minimum Request: Half-day increments.
+Approval: Manager approval required; submit at least 5 business days in advance for
+          planned leave, or as soon as possible for emergencies.
+
+2. SICK LEAVE
+--------------
+Entitlement: 10 days per calendar year (front-loaded January 1).
+Purpose: Personal illness, injury, medical appointments, or caring for immediate family.
+Documentation: Medical certificate required for absences exceeding 3 consecutive days.
+Carryover: Does not carry over; not paid out on termination.
+
+3. PARENTAL LEAVE
+------------------
+Primary Caregiver (birth, adoption, surrogacy):
+  Eligibility: Employees with 12+ months of continuous service
+  Duration:    16 weeks fully paid, followed by 4 weeks at 60% pay
+  Top-up:      Coordinates with applicable state/federal family leave programs
+
+Secondary Caregiver (partner leave):
+  Eligibility: 12+ months of service
+  Duration:    4 weeks fully paid
+
+Adoption Leave:
+  Same as birth parent leave; additional 5 days for court/legal proceedings.
+
+Return to Work: Employee guaranteed same or equivalent role on return.
+Notification: At least 8 weeks advance notice preferred.
+
+4. BEREAVEMENT LEAVE
+---------------------
+Immediate family (spouse, domestic partner, child, parent, sibling): 3 days paid
+Extended family (grandparent, grandchild, in-laws, aunt/uncle): 1 day paid
+Close friend / non-family: 1 day unpaid discretionary leave with manager approval
+Additional time may be taken as PTO or unpaid leave.
+
+5. JURY DUTY AND COURT APPEARANCES
+------------------------------------
+Employees summoned for jury duty receive full pay for the duration.
+Provide a copy of the court summons to HR within 2 business days of receipt.
+If daily court payment is received, it may be retained by the employee.
+
+6. MEDICAL / FAMILY LEAVE (FMLA)
+----------------------------------
+ACME complies fully with the Family and Medical Leave Act (FMLA).
+Eligible employees (12+ months, 1250+ hours) may take up to 12 weeks unpaid leave per year for:
+  - Serious personal health condition
+  - Care for spouse, child, or parent with serious health condition
+  - Birth, adoption, or foster placement of a child
+  - Qualifying military exigency
+
+FMLA leave may run concurrently with paid leave (PTO/sick).
+Contact HR to initiate FMLA paperwork at least 30 days before foreseeable leave.
+
+7. UNPAID LEAVE OF ABSENCE
+----------------------------
+Employees may request unpaid leave for personal reasons not covered above.
+Minimum service requirement: 1 year
+Maximum duration: 3 months
+Approval: VP-level + HR Director sign-off required
+Benefits: Health insurance continues at employee's cost during unpaid leave.
+
+8. RELIGIOUS AND CULTURAL OBSERVANCES
+---------------------------------------
+ACME provides 2 floating holidays per year that may be used for religious or cultural observances.
+Additional observance days may be taken as PTO.
+Reasonable accommodations are made per applicable employment law.
+
+9. HOW TO REQUEST LEAVE
+------------------------
+1. Log in to hr.acme.internal
+2. Navigate to "Time Off" → "Request Leave"
+3. Select leave type, dates, and add notes
+4. Submit for manager approval
+5. HR is notified automatically for leaves exceeding 3 days
+
+Emergency leave: Email your manager and hr@acme.com simultaneously.
+                 HR will process retroactively.
+
+Contact HR: hr@acme.com | ext. 4000
